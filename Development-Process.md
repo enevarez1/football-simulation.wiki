@@ -41,5 +41,18 @@ Features that will be completed during this iteration:
 
 
 ## Offense Formulation
+
+Features that will be completed during this iteration:
+* Offense Playbooks
+* Playbooks will now be used in formulas
+
 ## Defense Formulation
+
+Features that will be completed during this iteration:
+* Defense Playbooks
+* Playbooks will now be used in formulas
+
 ## Matchup Formulation
+
+Features that will be completed during this iteration:
+* Plays will have formula that takes in play-call matchups and player matchups
